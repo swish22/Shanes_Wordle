@@ -62,7 +62,8 @@ export const WORD_LIST_5 = [
   "CACHE",
   "MACRO",
   "PECAN",
-  "CHEST"
+  "CHEST",
+  "DRAIN"
   
 
 ];
@@ -76,7 +77,11 @@ export const WORD_LIST_3 = [
     "POP",
     "MOP",
     "SOW",
-    "MOW"
+    "MOW",
+    "SKY",
+    "FLY",
+    "DRY",
+    "SKI"
 
 ]
 
@@ -102,7 +107,8 @@ export const WORD_LIST_4= [
     "TOUR",
     "DOVE",
     "NINE",
-    "THAI"
+    "THAI",
+    "LUCK"
     
 
 
