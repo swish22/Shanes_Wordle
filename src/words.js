@@ -63,56 +63,73 @@ export const WORD_LIST_5 = [
   "MACRO",
   "PECAN",
   "CHEST",
-  "DRAIN"
-  
+  "DRAIN",
+  "WHALE",
+
+  "ALARM",
+  "BLOOM",
+  "CLOUD",
+  "CORAL",
+  "CROWN",
+  "DANCE",
+  "EARTH",
+  "FROST",
+  "GHOST",
+  "HEART",
+
+  "IRONY",
+  "LASER",
+  "MAPLE",
+  "METAL",
+  "MOTOR",
+  "MOUSE",
+  "NOVEL",
+  "PANEL",
+  "PEARL",
+  "PILOT",
+
+  "PLAIN",
+  "SCALE",
+  "SHARK",
+  "SMILE",
+  "SOUND",
+  "SPEED",
+  "STEAM",
+  "SUGAR",
+  "SWORD",
+  "TIRED"
 
 ];
 
 export const WORD_LIST_3 = [
-    "FIT",
-    "HIT",
-    "SIT",
-    "TOP",
-    "WHY",
-    "POP",
-    "MOP",
-    "SOW",
-    "MOW",
-    "SKY",
-    "FLY",
-    "DRY",
-    "SKI"
+  "FIT", "HIT", "SIT", "TOP", "WHY", "POP", "MOP", "SOW", "MOW",
+  "SKY", "FLY", "DRY", "SKI",
 
-]
+  "CAT", "DOG", "RAT", "BAT", "HAT", "MAT",
+  "SUN", "MOON", "DAY",
+  "RED", "TAN", "INK",
+  "CUP", "PEN", "KEY",
+  "BOX", "BAG", "JAR",
+  "CAR", "VAN", "BUS",
+  "NET", "WEB", "LOG",
+  "ICE", "OIL", "JET"
+];
 
-export const WORD_LIST_4= [
-    "FOUR",
-    "FIVE",
-    "LOCK",
-    "TOPS",
-    "WAIT",
-    "HOPE",
-    "NOPE",
-    "SHOP",
-    "WAIT",
-    "MATE",
-    "RATE",
-    "GATE",
-    "TRAP",
-    "SHIP",
+export const WORD_LIST_4 = [
+  "FOUR", "FIVE", "LOCK", "TOPS", "WAIT", "HOPE", "NOPE", "SHOP",
+  "MATE", "RATE", "GATE", "TRAP", "SHIP",
 
-    "ROPE",
-    "ZERO",
-    "HERO",
-    "TOUR",
-    "DOVE",
-    "NINE",
-    "THAI",
-    "LUCK"
-    
+  "ROPE", "ZERO", "HERO", "TOUR", "DOVE", "NINE", "THAI", "LUCK",
+  "ORCA", "SPOT",
 
-
-]
+  "WIND", "FIRE", "WATER", "ROCK",
+  "TREE", "LEAF", "ROOT",
+  "STAR", "MOON", "DARK",
+  "FAST", "SLOW",
+  "PLAY", "GAME",
+  "CODE", "DATA",
+  "PATH", "TURN", "DATE"
+];
 
 export function getDailyWord() {
   const startDate = new Date(2026, 0, 3); // Jan 3, 2026

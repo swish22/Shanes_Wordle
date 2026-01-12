@@ -135,9 +135,7 @@ function Game({W_length, onGameOver, onFirstGuess}) {
     inputRefs.current[currAttempt]?.[0]?.focus();
   }}, [currAttempt]);
   const [statusBoard, setStatusBoard] = useState(Array.from({ length: 5 }, () => new Array(wordLength).fill('')));
-  /*-----------------------------------------------CONSTANTS----------------------------------------*/
-  const total_cols = 5;
-  const total_rows = 5;
+  /*-----------------------------------------KEYBOARD VISUAL CONSTANTS----------------------------------------*/
   const keyboardStatus = {};
   for(let row = 0; row < currAttempt; row++) {
     for (let col = 0; col < wordLength; col++){
@@ -159,7 +157,7 @@ function Game({W_length, onGameOver, onFirstGuess}) {
 
 
 
-/*-----------------------------------------------FUNCTIONS----------------------------------------*/
+/*----------------------------------------------FUNCTIONS----------------------------------------*/
   function handleOnChange(rowIndex, colIndex, newLetter) {
     if (gameOver) return;
     if (rowIndex !== currAttempt) return;
@@ -234,9 +232,9 @@ function Game({W_length, onGameOver, onFirstGuess}) {
 
 
     setStatusBoard(nextStatus);
-    /*----------------------------------------------------*/
+    /*-------------------------------------------------------------------------*/
 
-    /*----------CHECK CORRECTNESS------------*/
+    /*-----------------------------CHECK CORRECTNESS-------------------------*/
     if (guessedWord === word) {
       alert(`Correct! You won in ${currAttempt + 1} attempts!`);
       //setGameOver(true);
@@ -288,7 +286,7 @@ function resetGame() { //resets the same game with same word length
   }, [currAttempt, board]); // Re-run when these values change, allows constant update of new variables
 /*---------------------------------------------------------------------------------------------*/
 
-/*--------------------------------------------------RETURN STATEMENT----------------------------------*/
+/*------------------------------------------------RETURN STATEMENT----------------------------------*/
   return (
     <>
     <div className="game-board">
@@ -306,6 +304,18 @@ function resetGame() { //resets the same game with same word length
         />
       ))}
     </div>
+    
+    {gameOver && ( // this is how you do if for rendering components
+      <div className='answer-display'> 
+        <text className='answer-display-ans'>
+          Answer: 
+        </text>
+        <br></br>
+        <text className='answer-display-word'>
+          {word}
+        </text>
+      </div>
+    )}
     <div className='keyboard-display'>
       <Keyboard
       keyboardStatus={keyboardStatus}>
